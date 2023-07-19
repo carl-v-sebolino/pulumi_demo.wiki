@@ -1,4 +1,4 @@
-Checkout **``stack``** branch for code example.
+Checkout **``abs_enc``** branch for code example.
 
 # Component Resource
 * is a logical grouping of resources.
