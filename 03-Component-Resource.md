@@ -1,6 +1,6 @@
 Checkout **``abs_enc``** branch for code example.
 
-# Component Resource
+# Intro to Component Resource
 * is a logical grouping of resources.
 * A resource in Pulumi terms is basically a building block.
 * That building block could be a base component like an **``s3.Bucket``** object that’s managed by external providers like your favorite cloud provider.
