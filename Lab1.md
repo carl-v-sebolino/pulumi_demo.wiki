@@ -1,4 +1,3 @@
-# Laboratory 1
 This example will demonstrate how to easily deploy a static website.
 
 Before you get started using Pulumi, let’s run through a few quick steps to ensure your environment is set up correctly.
