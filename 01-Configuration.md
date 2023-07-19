@@ -1,5 +1,6 @@
+Checkout **``config``** branch for code example.
+
 ## Setting Configuration
-* checkout **``config``** branch for code example.
 * **``pulumi config``** - command manages configuration for your stack
 * **``pulumi config set``** - writes values to a stack configuration
 
