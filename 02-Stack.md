@@ -1,4 +1,5 @@
 # Stack
+* checkout **``stack``** branch for code example.
 * When you bootstrap a project, you have to initialize a stack
 * Every program has corresponding stacks, or isolated, independently configurable instances of your Pulumi program.
 * The default is **``dev``**
